@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hannah at Work - Professional Digital Presence for Kenyan Schools</title>
+    <meta name="description" content="Strategic websites and digital platforms for Kenyan schools. Combining 8+ years of school operations expertise with web design and parent psychology. Digital Presence | Operations Consulting | School Oversight.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --midnight: #0A1128;
+            --electric-purple: #8B5CF6;
+            --cyan-glow: #06B6D4;
+            --sunset-orange: #FB923C;
+            --slate: #64748B;
+            --off-white: #F8FAFC;
+            --pure-white: #FFFFFF;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: var(--midnight);
+            color: var(--off-white);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 300;
+            line-height: 1.2;
+        }
+
+        h1 {
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            font-weight: 300;
+        }
+
+        h2 {
+            font-size: clamp(2rem, 4vw, 3.5rem);
+            margin-bottom: 1.5rem;
+        }
+
+        h3 {
+            font-size: clamp(1.5rem, 3vw, 2rem);
+            margin-bottom: 1rem;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            backdrop-filter: blur(20px);
+            background: rgba(10, 17, 40, 0.8);
+            border-bottom: 1px solid rgba(139, 92, 246, 0.1);
+            z-index: 1000;
+            padding: 1.5rem 2rem;
+        }
+
+        .nav-container {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            background: linear-gradient(135deg, var(--electric-purple), var(--cyan-glow));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--off-white);
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: var(--cyan-glow);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            padding: 8rem 2rem 4rem;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 80%;
+            height: 150%;
+            background: radial-gradient(circle, rgba(139, 92, 246, 0.15), transparent 70%);
+            animation: float 20s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translate(0, 0) rotate(0deg); }
+            50% { transform: translate(-50px, 50px) rotate(5deg); }
+        }
+
+        .hero-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-label {
+            display: inline-block;
+            padding: 0.5rem 1.5rem;
+            background: rgba(139, 92, 246, 0.1);
+            border: 1px solid rgba(139, 92, 246, 0.3);
+            border-radius: 50px;
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 2rem;
+            color: var(--cyan-glow);
+            animation: fadeInUp 0.8s ease 0.2s both;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero h1 {
+            margin-bottom: 1.5rem;
+            animation: fadeInUp 0.8s ease 0.4s both;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1.1rem, 2vw, 1.4rem);
+            color: var(--slate);
+            max-width: 800px;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+            animation: fadeInUp 0.8s ease 0.6s both;
+        }
+
+        .hero-description {
+            font-size: clamp(1rem, 1.8vw, 1.2rem);
+            max-width: 900px;
+            margin-bottom: 3rem;
+            line-height: 1.8;
+            animation: fadeInUp 0.8s ease 0.7s both;
+        }
+
+        .gradient-text {
+            background: linear-gradient(135deg, var(--electric-purple), var(--cyan-glow), var(--sunset-orange));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* Buttons */
+        .cta-group {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            animation: fadeInUp 0.8s ease 0.8s both;
+        }
+
+        .btn {
+            padding: 1rem 2.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            display: inline-block;
+            position: relative;
+            overflow: hidden;
+            font-size: 1rem;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--electric-purple), var(--cyan-glow));
+            color: var(--pure-white);
+            border: none;
+        }
+
+        .btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--cyan-glow), var(--electric-purple));
+            transition: left 0.3s ease;
+        }
+
+        .btn-primary:hover::before {
+            left: 0;
+        }
+
+        .btn-primary span {
+            position: relative;
+            z-index: 1;
+        }
+
+        .btn-secondary {
+            background: transparent;
+            border: 2px solid var(--electric-purple);
+            color: var(--electric-purple);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(139, 92, 246, 0.1);
+            border-color: var(--cyan-glow);
+            color: var(--cyan-glow);
+        }
+
+        /* Section Styles */
+        section {
+            padding: 6rem 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-label {
+            color: var(--cyan-glow);
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 1rem;
+        }
+
+        /* Service Cards */
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .service-card {
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.05), rgba(6, 182, 212, 0.05));
+            border: 1px solid rgba(139, 92, 246, 0.2);
+            border-radius: 20px;
+            padding: 3rem;
+            transition: all 0.4s ease;
+            position: relative;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--cyan-glow);
+            box-shadow: 0 20px 60px rgba(139, 92, 246, 0.3);
+        }
+
+        .service-card-icon {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .service-card h3 {
+            color: var(--cyan-glow);
+            margin-bottom: 1rem;
+        }
+
+        .service-card p {
+            color: var(--slate);
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+
+        .service-card .price {
+            color: var(--sunset-orange);
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Features Grid */
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            margin-top: 3rem;
+        }
+
+        .feature {
+            text-align: center;
+        }
+
+        .feature-icon {
+            font-size: 3rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .feature h3 {
+            color: var(--cyan-glow);
+            margin-bottom: 1rem;
+        }
+
+        .feature p {
+            color: var(--slate);
+            line-height: 1.8;
+        }
+
+        /* Pricing Tiers */
+        .pricing-tiers {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2.5rem;
+            margin: 3rem 0;
+        }
+
+        .tier-card {
+            background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(6, 182, 212, 0.1));
+            border: 2px solid rgba(139, 92, 246, 0.3);
+            border-radius: 20px;
+            padding: 3rem 2.5rem;
+            transition: all 0.4s ease;
+        }
+
+        .tier-card.featured {
+            border-color: var(--sunset-orange);
+            position: relative;
+        }
+
+        .tier-card.featured::before {
+            content: 'MOST POPULAR';
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--sunset-orange);
+            color: var(--midnight);
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+        }
+
+        .tier-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--cyan-glow);
+            box-shadow: 0 20px 60px rgba(139, 92, 246, 0.3);
+        }
+
+        .tier-card h4 {
+            color: var(--cyan-glow);
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .tier-card .tier-price {
+            font-size: 3rem;
+            font-family: 'Cormorant Garamond', serif;
+            color: var(--sunset-orange);
+            font-weight: 600;
+            margin: 1.5rem 0;
+        }
+
+        .tier-card .tier-timeline {
+            color: var(--slate);
+            margin-bottom: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid rgba(139, 92, 246, 0.2);
+        }
+
+        .tier-card ul {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+
+        .tier-card li {
+            padding: 0.75rem 0;
+            padding-left: 2rem;
+            position: relative;
+            color: var(--slate);
+            line-height: 1.7;
+        }
+
+        .tier-card li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--cyan-glow);
+            font-weight: 700;
+        }
+
+        /* About Section */
+        .about-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .about-content p {
+            font-size: 1.1rem;
+            color: var(--slate);
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-content strong {
+            color: var(--off-white);
+        }
+
+        /* Contact */
+        .contact-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .contact-methods {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+            margin: 3rem 0;
+        }
+
+        .contact-method {
+            background: rgba(10, 17, 40, 0.5);
+            border: 1px solid rgba(139, 92, 246, 0.3);
+            border-radius: 15px;
+            padding: 2.5rem;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .contact-method:hover {
+            border-color: var(--cyan-glow);
+            transform: translateY(-5px);
+        }
+
+        .contact-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .contact-method h4 {
+            color: var(--cyan-glow);
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-method p {
+            color: var(--slate);
+            margin-bottom: 0.5rem;
+        }
+
+        .contact-method a {
+            color: var(--sunset-orange);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .contact-method a:hover {
+            color: var(--cyan-glow);
+        }
+
+        /* Footer */
+        footer {
+            background: rgba(10, 17, 40, 0.8);
+            border-top: 1px solid rgba(139, 92, 246, 0.2);
+            padding: 3rem 2rem 2rem;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .footer-logo {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.8rem;
+            font-weight: 600;
+            background: linear-gradient(135deg, var(--electric-purple), var(--cyan-glow));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: var(--slate);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--cyan-glow);
+        }
+
+        /* Scroll reveal animation */
+        .reveal {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.8s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .service-grid,
+            .pricing-tiers {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 4rem 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">Hannah at Work</div>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-label">Professional Digital Presence for Kenyan Schools</div>
+            <h1>Strategic Websites That <span class="gradient-text">Attract Quality Parents</span></h1>
+            <p class="hero-subtitle">
+                Combining 8+ years of school operations expertise with strategic web design and parent psychology
+            </p>
+            <p class="hero-description">
+                I help schools build their online presence with websites that work. The difference? Unlike typical web designers, I understand schools from the inside. I know what parents look for, what questions they ask, and what makes them choose one school over another.
+            </p>
+            <p class="hero-description" style="font-weight: 600; color: var(--off-white);">
+                Your website isn't just a digital brochure. It's your 24/7 enrollment tool.
+            </p>
+            <div class="cta-group">
+                <a href="#services" class="btn btn-primary"><span>View Service Packages</span></a>
+                <a href="#contact" class="btn btn-secondary">Book Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section id="services" class="reveal">
+        <div class="section-header">
+            <div class="section-label">How I Can Help</div>
+            <h2>Three Ways to <span class="gradient-text">Strengthen Your School</span></h2>
+        </div>
+
+        <div class="service-grid">
+            <div class="service-card">
+                <div class="service-card-icon">💻</div>
+                <h3>Website & Digital Presence</h3>
+                <p>Modern, mobile-responsive websites designed to attract parents and support enrollment. Strategic copywriting, Google Business optimization, and social media foundations, all of which are built with school operations expertise.</p>
+                <p class="price">From KES 65,000</p>
+                <a href="#digital-presence" class="btn btn-secondary" style="width: 100%;">View Packages</a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-card-icon">⚙️</div>
+                <h3>Operations Consulting</h3>
+                <p>Comprehensive audits and systems implementation for schools ready to strengthen operations. Move from discovery sessions to full transformation partnerships, leveraging 8+ years of hands-on experience.</p>
+                <p class="price">From KES 35,000</p>
+                <a href="#operations" class="btn btn-secondary" style="width: 100%;">View Services</a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-card-icon">👁️</div>
+                <h3>School Oversight</h3>
+                <p>Premium ongoing monitoring for senior founders, diaspora owners, and working professionals who need independent professional oversight. Available by consultation only.</p>
+                <p class="price">From KES 50,000/month</p>
+                <a href="#oversight" class="btn btn-secondary" style="width: 100%;">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Me -->
+    <section class="reveal">
+        <div class="section-header">
+            <div class="section-label">What Makes Me Different</div>
+            <h2>More Than a <span class="gradient-text">Web Designer</span></h2>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature">
+                <div class="feature-icon">🎓</div>
+                <h3>8+ Years School Operations Expertise</h3>
+                <p>I started in education at 19 and spent the next 8+ years running school operations. I've built systems, managed teams, navigated CBC transitions, and learned what makes schools thrive.</p>
+                <p style="margin-top: 1rem; font-weight: 600; color: var(--off-white);">I don't just design websites. I understand your challenges.</p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">🧠</div>
+                <h3>Psychology-Informed Strategy</h3>
+                <p>With a B.A. in Psychology (Industrial/Organizational Psychology & Management), I understand human behavior and decision-making.</p>
+                <p style="margin-top: 1rem; font-weight: 600; color: var(--off-white);">Your website isn't about aesthetics. It's about converting inquiries into enrollments.</p>
+            </div>
+
+            <div class="feature">
+                <div class="feature-icon">📈</div>
+                <h3>Enrollment-Focused Results</h3>
+                <p>Every website I build is designed with one goal: help you attract and enroll quality students.</p>
+                <p style="margin-top: 1rem; font-weight: 600; color: var(--off-white);">From copywriting to calls-to-action, every element is optimized for parent engagement.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Digital Presence Packages -->
+    <section id="digital-presence" class="reveal">
+        <div class="section-header">
+            <div class="section-label">Digital Presence Services</div>
+            <h2>Professional Websites Built for <span class="gradient-text">Enrollment Success</span></h2>
+            <p style="font-size: 1.1rem; color: var(--slate); max-width: 800px; margin: 1rem auto;">
+                Three service tiers designed for schools at different stages
+            </p>
+        </div>
+
+        <div class="pricing-tiers">
+            <!-- Essential Tier -->
+            <div class="tier-card">
+                <h4>Essential</h4>
+                <div class="tier-price">KES 65,000</div>
+                <div class="tier-timeline">Timeline: 2-3 weeks<br>For: Small schools, budget-conscious</div>
+                
+                <ul>
+                    <li>Professional 5-6 page website</li>
+                    <li>Strategic copywriting (parent-focused)</li>
+                    <li>Mobile-responsive design</li>
+                    <li>Google Business Profile setup</li>
+                    <li>WhatsApp Business integration</li>
+                    <li>1-hour training session</li>
+                    <li>30 days post-launch support</li>
+                </ul>
+                
+                <a href="#contact" class="btn btn-secondary" style="width: 100%;">Get Started</a>
+            </div>
+
+            <!-- Professional Tier -->
+            <div class="tier-card featured">
+                <h4>Professional</h4>
+                <div class="tier-price">KES 110,000</div>
+                <div class="tier-timeline">Timeline: 3-4 weeks<br>For: Medium schools, competitive markets</div>
+                
+                <p style="color: var(--cyan-glow); margin-bottom: 1rem; font-weight: 600;">Everything in Essential, PLUS:</p>
+                <ul>
+                    <li>Enhanced 8-10 page website</li>
+                    <li>Social media foundation (FB + IG)</li>
+                    <li>First month's content created</li>
+                    <li>10 Canva templates for DIY content</li>
+                    <li>Email signature templates</li>
+                    <li>Google Analytics setup</li>
+                    <li>2-hour training session</li>
+                    <li>60 days post-launch support</li>
+                </ul>
+                
+                <a href="#contact" class="btn btn-primary" style="width: 100%;"><span>Get Started</span></a>
+            </div>
+
+            <!-- Premium Tier -->
+            <div class="tier-card">
+                <h4>Premium</h4>
+                <div class="tier-price">KES 150,000</div>
+                <div class="tier-timeline">Timeline: 4-5 weeks<br>For: Large schools, premium positioning</div>
+                
+                <p style="color: var(--cyan-glow); margin-bottom: 1rem; font-weight: 600;">Everything in Professional, PLUS:</p>
+                <ul>
+                    <li>Comprehensive 12-15 page website</li>
+                    <li>3 months of social content created</li>
+                    <li>Complete brand guidelines package</li>
+                    <li>Print templates (letterhead, cards)</li>
+                    <li>20+ Canva templates</li>
+                    <li>Advanced features (newsletter, CRM)</li>
+                    <li>3-hour comprehensive training</li>
+                    <li>90 days premium support</li>
+                    <li>Monthly check-ins (first 3 months)</li>
+                </ul>
+                
+                <a href="#contact" class="btn btn-secondary" style="width: 100%;">Get Started</a>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 3rem;">
+            <p style="color: var(--slate); font-size: 1.1rem;">
+                <strong>Add-On:</strong> Website Maintenance & Support - KES 8,000/month
+            </p>
+        </div>
+    </section>
+
+    <!-- Operations Consulting -->
+    <section id="operations" class="reveal">
+        <div class="section-header">
+            <div class="section-label">Operations Consulting</div>
+            <h2>Strengthen Your School's <span class="gradient-text">Operational Foundation</span></h2>
+            <p style="font-size: 1.1rem; color: var(--slate); max-width: 800px; margin: 1rem auto;">
+                From quick discovery sessions to comprehensive transformation
+            </p>
+        </div>
+
+        <div class="service-grid">
+            <div class="service-card">
+                <h3>Discovery Session</h3>
+                <p class="price">KES 35,000</p>
+                <p><strong style="color: var(--off-white);">Timeline:</strong> 1 week</p>
+                
+                <p style="margin-top: 1.5rem; margin-bottom: 1rem;"><strong style="color: var(--cyan-glow);">What You Get:</strong></p>
+                <ul style="list-style: none;">
+                    <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative; color: var(--slate);">
+                        <span style="position: absolute; left: 0; color: var(--sunset-orange);">→</span>
+                        1 full day on-site observation
+                    </li>
+                    <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative; color: var(--slate);">
+                        <span style="position: absolute; left: 0; color: var(--sunset-orange);">→</span>
+                        Stakeholder interviews
+                    </li>
+                    <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative; color: var(--slate);">
+                        <span style="position: absolute; left: 0; color: var(--sunset-orange);">→</span>
+                        10-page findings report
+                    </li>
+                    <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative; color: var(--slate);">
+                        <span style="position: absolute; left: 0; color: var(--sunset-orange);">→</span>
+                        2-hour debrief presentation
+                    </li>
+                </ul>
+                
+                <a href="#contact" class="btn btn-secondary" style="width: 100%; margin-top: 1.5rem;">Learn More</a>
+            </div>
+
+            <div class="service-card">
+                <h3>Comprehensive Audit</h3>
+                <p class="price">KES 150,000</p>
+                <p><strong style="color: var(--off-white);">Timeline:</strong> 3 weeks</p>
+                
+                <p style="margin-top: 1.5rem; margin-bottom: 1rem;"><strong style="color: var(--cyan-glow);">What You Get:</strong></p>
+                <ul style="list-style: none;">
+                    <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative; color: var(--slate);">
+                        <span style="position: absolute; left: 0; color: var(--sunset-orange);">→</span>
+                        5 days on-site across 2-3 weeks
+                    </li>
+                    <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative; color: var(--slate);">
+                        <span style="position: absolute; left: 0; color: var(--sunset-orange);">→</span>
+                        Deep systems analysis
+                    </li>
+                    <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative; color: var(--slate);">
+                        <span style="position: absolute; left: 0; color: var(--sunset-orange);">→</span>
+                        30-35 page diagnostic report
+                    </li>
+                    <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative; color: var(--slate);">
+                        <span style="position: absolute; left: 0; color: var(--sunset-orange);">→</span>
+                        90-day implementation roadmap
+                    </li>
+                    <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative; color: var(--slate);">
+                        <span style="position: absolute; left: 0; color: var(--sunset-orange);">→</span>
+                        3-hour leadership presentation
+                    </li>
+                </ul>
+                
+                <a href="#contact" class="btn btn-secondary" style="width: 100%; margin-top: 1.5rem;">Learn More</a>
+            </div>
+
+            <div class="service-card">
+                <h3>Audit + Implementation</h3>
+                <p class="price">KES 280,000</p>
+                <p><strong style="color: var(--off-white);">Timeline:</strong> 4 months</p>
+                
+                <p style="margin-top: 1.5rem; margin-bottom: 1rem;"><strong style="color: var(--cyan-glow);">Everything in Audit, PLUS:</strong></p>
+                <ul style="list-style: none;">
+                    <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative; color: var(--slate);">
+                        <span style="position: absolute; left: 0; color: var(--sunset-orange);">→</span>
+                        3-month hands-on implementation
+                    </li>
+                    <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative; color: var(--slate);">
+                        <span style="position: absolute; left: 0; color: var(--sunset-orange);">→</span>
+                        Monthly on-site implementation days
+                    </li>
+                    <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative; color: var(--slate);">
+                        <span style="position: absolute; left: 0; color: var(--sunset-orange);">→</span>
+                        Staff training delivery
+                    </li>
+                    <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative; color: var(--slate);">
+                        <span style="position: absolute; left: 0; color: var(--sunset-orange);">→</span>
+                        Custom tools & templates
+                    </li>
+                    <li style="padding: 0.5rem 0; padding-left: 1.5rem; position: relative; color: var(--slate);">
+                        <span style="position: absolute; left: 0; color: var(--sunset-orange);">→</span>
+                        Final implementation report
+                    </li>
+                </ul>
+                
+                <a href="#contact" class="btn btn-secondary" style="width: 100%; margin-top: 1.5rem;">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- School Oversight -->
+    <section id="oversight" class="reveal">
+        <div class="section-header">
+            <div class="section-label">Premium Services</div>
+            <h2>School Oversight & <span class="gradient-text">Monitoring</span></h2>
+            <p style="font-size: 1.1rem; color: var(--sunset-orange); max-width: 800px; margin: 1rem auto; font-weight: 600;">
+                Available by Consultation Only
+            </p>
+        </div>
+
+        <div class="about-content">
+            <p style="text-align: center; margin-bottom: 2rem;">
+                Professional oversight for senior founders, diaspora owners, and working professionals who need independent eyes on the ground.
+            </p>
+
+            <div style="background: linear-gradient(135deg, rgba(139, 92, 246, 0.1), rgba(6, 182, 212, 0.1)); border: 1px solid rgba(139, 92, 246, 0.3); border-radius: 20px; padding: 3rem; margin: 2rem 0;">
+                <h3 style="color: var(--cyan-glow); text-align: center; margin-bottom: 2rem;">Who This Is For</h3>
+                <ul style="list-style: none; color: var(--slate); line-height: 2;">
+                    <li style="padding: 0.5rem 0; padding-left: 2rem; position: relative;">
+                        <span style="position: absolute; left: 0; color: var(--cyan-glow);">✓</span>
+                        Senior school founders transitioning from daily operations
+                    </li>
+                    <li style="padding: 0.5rem 0; padding-left: 2rem; position: relative;">
+                        <span style="position: absolute; left: 0; color: var(--cyan-glow);">✓</span>
+                        Diaspora owners managing schools from UK/US/Canada/Gulf
+                    </li>
+                    <li style="padding: 0.5rem 0; padding-left: 2rem; position: relative;">
+                        <span style="position: absolute; left: 0; color: var(--cyan-glow);">✓</span>
+                        Working professionals running schools alongside careers
+                    </li>
+                    <li style="padding: 0.5rem 0; padding-left: 2rem; position: relative;">
+                        <span style="position: absolute; left: 0; color: var(--cyan-glow);">✓</span>
+                        Second-generation owners managing inherited schools
+                    </li>
+                </ul>
+            </div>
+
+            <h3 style="color: var(--cyan-glow); margin-top: 3rem; margin-bottom: 1rem;">Oversight Packages</h3>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-top: 2rem;">
+                <div style="background: rgba(10, 17, 40, 0.5); border: 1px solid rgba(139, 92, 246, 0.3); border-radius: 15px; padding: 2rem;">
+                    <h4 style="color: var(--sunset-orange); margin-bottom: 0.5rem;">Standard Oversight</h4>
+                    <p style="font-size: 2rem; font-family: 'Cormorant Garamond', serif; color: var(--cyan-glow); margin: 1rem 0;">KES 50,000<span style="font-size: 1rem; color: var(--slate);">/month</span></p>
+                    <p style="color: var(--slate); font-size: 0.9rem;">Minimum 3 months</p>
+                    <p style="margin-top: 1rem; color: var(--off-white);">2 unannounced visits/month, comprehensive monthly reports, quarterly strategic calls</p>
+                </div>
+
+                <div style="background: rgba(10, 17, 40, 0.5); border: 1px solid rgba(139, 92, 246, 0.3); border-radius: 15px; padding: 2rem;">
+                    <h4 style="color: var(--sunset-orange); margin-bottom: 0.5rem;">Premium Oversight</h4>
+                    <p style="font-size: 2rem; font-family: 'Cormorant Garamond', serif; color: var(--cyan-glow); margin: 1rem 0;">KES 70,000<span style="font-size: 1rem; color: var(--slate);">/month</span></p>
+                    <p style="color: var(--slate); font-size: 0.9rem;">Minimum 3 months</p>
+                    <p style="margin-top: 1rem; color: var(--off-white);">3 visits/month, enhanced reporting, monthly strategic calls, priority response</p>
+                </div>
+            </div>
+
+            <p style="text-align: center; margin-top: 2rem; color: var(--slate);">
+                <strong>Service area:</strong> Nairobi and surrounding counties (50km radius)
+            </p>
+
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="#contact" class="btn btn-primary"><span>Request Confidential Consultation</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="reveal">
+        <div class="section-header">
+            <div class="section-label">About Me</div>
+            <h2>Hi, I'm <span class="gradient-text">Hannah</span></h2>
+        </div>
+
+        <div class="about-content">
+            <p>I spent over eight years running school operations in Kenya, starting at 19, continuing through different chapters of my career. I built systems, led teams, managed budgets, and learned what separates schools that thrive from schools that merely survive.</p>
+            
+            <p>When that chapter ended unexpectedly, I channeled my school operations expertise into helping other schools succeed. Today, I combine operational knowledge, psychology training, and digital strategy to help schools build professional online presence and strengthen their systems.</p>
+            
+            <p><strong>Whether you need a website that actually converts parents, operational clarity, or ongoing professional oversight, I bring hands-on experience, not just theory.</strong></p>
+            
+            <h3 style="color: var(--cyan-glow); margin-top: 2.5rem; margin-bottom: 1rem;">My Background</h3>
+            <p><strong>Education Sector (8+ years):</strong> School operations leadership, systems design, team management, financial oversight, CBC transitions, quality assurance</p>
+            
+            <p><strong>Research & Development:</strong> Field research coordination with Kenya National Bureau of Statistics (2019 Census), Edinburgh University, University of Nairobi, and international development organizations</p>
+            
+            <p><strong>Education:</strong> B.A. in Psychology (Industrial/Organizational Psychology & Management concentrations) plus Postgraduate Certificate in TESOL</p>
+            
+            <div style="text-align: center; margin-top: 3rem;">
+                <a href="#contact" class="btn btn-primary"><span>Let's Work Together</span></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="reveal">
+        <div class="section-header">
+            <h2>Let's Talk About Your School</h2>
+            <p style="font-size: 1.1rem; color: var(--slate); max-width: 700px; margin: 1rem auto;">
+                Whether you're considering digital presence services, operational support, or professional oversight, I'm here to help.
+            </p>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-methods">
+                <div class="contact-method">
+                    <div class="contact-icon">📧</div>
+                    <div class="contact-info">
+                        <h4>Email</h4>
+                        <p>(I respond within 24 hours)</p>
+                        <a href="mailto:hannah.njoroge1@gmail.com">hannah.njoroge1@gmail.com</a>
+                    </div>
+                </div>
+
+                <div class="contact-method">
+                    <div class="contact-icon">💼</div>
+                    <div class="contact-info">
+                        <h4>LinkedIn</h4>
+                        <p>(Connect and message me directly)</p>
+                        <a href="https://www.linkedin.com/in/hannahnjoroge/" target="_blank">View Profile</a>
+                    </div>
+                </div>
+
+                <div class="contact-method">
+                    <div class="contact-icon">🌍</div>
+                    <div class="contact-info">
+                        <h4>Based in Nairobi, Kenya</h4>
+                        <p>Serving schools in Nairobi and surrounding counties (50km radius)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="background: rgba(10, 17, 40, 0.5); border-radius: 15px; padding: 2rem; margin-top: 2rem;">
+                <h4 style="color: var(--cyan-glow); margin-bottom: 1rem; text-align: center;">Consultation Process</h4>
+                <div style="display: grid; gap: 1.5rem;">
+                    <div>
+                        <strong style="color: var(--sunset-orange);">Step 1: Initial Conversation (20-30 minutes, free)</strong>
+                        <p style="color: var(--slate); margin-top: 0.5rem;">Understand your needs, explain relevant services, answer all questions; no pressure, just clarity</p>
+                    </div>
+                    <div>
+                        <strong style="color: var(--sunset-orange);">Step 2: Customized Proposal</strong>
+                        <p style="color: var(--slate); margin-top: 0.5rem;">Tailored to your school, clear pricing and timeline, detailed deliverables</p>
+                    </div>
+                    <div>
+                        <strong style="color: var(--sunset-orange);">Step 3: Project Begins</strong>
+                        <p style="color: var(--slate); margin-top: 0.5rem;">Clear kickoff process, regular communication, professional delivery</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Hannah at Work</div>
+            <div class="footer-links">
+                <a href="#services">Services</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+                <a href="https://www.linkedin.com/in/hannahnjoroge/" target="_blank">LinkedIn</a>
+            </div>
+            <div style="color: var(--slate); font-size: 0.9rem;">
+                © 2025 Hannah at Work - Professional Digital Presence & Operations Support for Kenyan Schools
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll reveal animation
+        function reveal() {
+            const reveals = document.querySelectorAll('.reveal');
+            reveals.forEach(element => {
+                const windowHeight = window.innerHeight;
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < windowHeight - elementVisible) {
+                    element.classList.add('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', reveal);
+        reveal();
+
+        // Smooth scroll for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
